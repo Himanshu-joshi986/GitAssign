@@ -43,6 +43,8 @@ const SIGNAL_META: Record<
   past_issue_similarity: { label: 'Historical match', icon: History, bar: 'bg-sky-400', text: 'text-sky-400' },
   component_overlap: { label: 'Components', icon: Boxes, bar: 'bg-violet-400', text: 'text-violet-400' },
   file_affinity: { label: 'File affinity', icon: FileCode2, bar: 'bg-amber-400', text: 'text-amber-400' },
+  recent_activity: { label: 'Recent work (90 d)', icon: Clock3, bar: 'bg-lime-400', text: 'text-lime-400' },
+  history: { label: 'Track record', icon: History, bar: 'bg-indigo-400', text: 'text-indigo-400' },
   recency: { label: 'Recency', icon: Clock3, bar: 'bg-cyan-400', text: 'text-cyan-400' },
   workload: { label: 'Workload', icon: Gauge, bar: 'bg-rose-400', text: 'text-rose-400' },
   domain: { label: 'Domain fit', icon: Sparkles, bar: 'bg-fuchsia-400', text: 'text-fuchsia-400' },

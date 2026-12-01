@@ -156,6 +156,9 @@ def assign_batch(issues: list, repo: str, capacity: int = 3) -> list:
                 assigned_dev = dev
                 assigned_signals = candidate
                 dev_load[dev] = dev_load.get(dev, 0) + 1
+                for p in engineered:
+                    if p["username"] == dev:
+                        p["open_issue_count"] = dev_load[dev]
                 break
 
         # Fallback: assign to best even if over capacity

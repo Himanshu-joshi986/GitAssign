@@ -1,0 +1,175 @@
+{
+ "gcn_val": {
+  "5": 0.3613937351802226,
+  "10": 0.3570860729834352,
+  "20": 0.34569444331379834,
+  "30": 0.3390987176014603,
+  "50": 0.31608905450301067
+ },
+ "gcn_pick": 5,
+ "gcn_test": [
+  24.873878235745703,
+  42.059463410681424,
+  49.49378872528924,
+  0.3624638866257985
+ ],
+ "gcn_diff": {
+  "a": "Revised signals, cross-project",
+  "b": "Graph, extended",
+  "d": 0.16747269862273903,
+  "lo": 0.14929749006678594,
+  "hi": 0.1860543226259395,
+  "win": 14,
+  "lose": 0,
+  "sigwin": 14,
+  "siglose": 0,
+  "prepo": 0.0001220703125
+ },
+ "fresh": {
+  "BM25 kNN": {
+   "a": "Revised signals, cross-project",
+   "b": "BM25 kNN",
+   "d": 0.0724257793438811,
+   "lo": 0.04175367770088539,
+   "hi": 0.1034835666336261,
+   "win": 10,
+   "lose": 4,
+   "sigwin": 2,
+   "siglose": 0,
+   "prepo": 0.0245361328125
+  },
+  "BiLSTM-attention": {
+   "a": "Revised signals, cross-project",
+   "b": "BiLSTM-attention",
+   "d": 0.12355715888006073,
+   "lo": 0.09846772569784404,
+   "hi": 0.14831267355892475,
+   "win": 12,
+   "lose": 2,
+   "sigwin": 7,
+   "siglose": 0,
+   "prepo": 0.001220703125
+  },
+  "Graph (LightGCN)": {
+   "a": "Revised signals, cross-project",
+   "b": "Graph (LightGCN)",
+   "d": 0.1932388839111048,
+   "lo": 0.15725873576879026,
+   "hi": 0.22885407338887415,
+   "win": 13,
+   "lose": 1,
+   "sigwin": 9,
+   "siglose": 0,
+   "prepo": 0.000244140625
+  },
+  "Fine-tuned DistilRoBERTa": {
+   "a": "Revised signals, cross-project",
+   "b": "Fine-tuned DistilRoBERTa",
+   "d": 0.09395477581344865,
+   "lo": 0.0695080207855719,
+   "hi": 0.11737224111625616,
+   "win": 11,
+   "lose": 3,
+   "sigwin": 5,
+   "siglose": 0,
+   "prepo": 0.0166015625
+  }
+ },
+ "fresh_mrr": {
+  "BM25 kNN": 0.44521894212831825,
+  "BiLSTM-attention": 0.39408756259213884,
+  "Graph (LightGCN)": 0.32440583756109465,
+  "Fine-tuned DistilRoBERTa": 0.42368994565875084,
+  "Revised signals, cross-project": 0.5176447214721994,
+  "Most frequent (90 d)": 0.4814150387386668
+ },
+ "emb_lm": {
+  "a": "Revised + embedding, cross-project",
+  "b": "LambdaMART",
+  "d": 0.008165735792488133,
+  "lo": -0.00166120075211051,
+  "hi": 0.017900268806107292,
+  "win": 9,
+  "lose": 5,
+  "sigwin": 0,
+  "siglose": 0,
+  "prepo": 0.216552734375
+ },
+ "emb_lm_other": {
+  "a": "Revised + embedding, cross-project",
+  "b": "LambdaMART",
+  "d": 0.008395194328549196,
+  "lo": -0.004142428006757224,
+  "hi": 0.021075684934127516,
+  "win": 8,
+  "lose": 6,
+  "sigwin": 0,
+  "siglose": 0,
+  "prepo": 0.267578125
+ },
+ "emb": {
+  "BM25 kNN": {
+   "a": "Revised + embedding, cross-project",
+   "b": "BM25 kNN",
+   "d": 0.11628544387499377,
+   "lo": 0.1004938307148942,
+   "hi": 0.13245851521405844,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 13,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  "BiLSTM-attention": {
+   "a": "Revised + embedding, cross-project",
+   "b": "BiLSTM-attention",
+   "d": 0.20294648119911735,
+   "lo": 0.1875327107455612,
+   "hi": 0.217937586597604,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 13,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  "Graph (LightGCN)": {
+   "a": "Revised + embedding, cross-project",
+   "b": "Graph (LightGCN)",
+   "d": 0.22840387206204563,
+   "lo": 0.20935557635310667,
+   "hi": 0.2472566717991633,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 14,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  "Fine-tuned DistilRoBERTa": {
+   "a": "Revised + embedding, cross-project",
+   "b": "Fine-tuned DistilRoBERTa",
+   "d": 0.1536052251589637,
+   "lo": 0.1384390283618856,
+   "hi": 0.1684880452643438,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 14,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  }
+ },
+ "conc": {
+  "LambdaMART": [
+   63.971481865872065,
+   10.571428571428571
+  ],
+  "bert": [
+   65.37397588594656,
+   4.571428571428571
+  ]
+ },
+ "lm_lost": [
+  "eslint/eslint",
+  "hashicorp/terraform",
+  "scikit-learn/scikit-learn"
+ ]
+}

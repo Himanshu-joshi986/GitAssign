@@ -17,6 +17,9 @@ def explain(issue: dict, profile: dict, signals: dict) -> dict:
     dev_comps  = json.loads(profile.get("components_json") or "{}")
 
     matched_files = [f for f in issue.get("mentioned_files", []) if f in dev_files]
+    if "s8_active_90d" in signals:
+        names = {f.rsplit("/", 1)[-1].lower() for f in issue.get("mentioned_files", [])}
+        matched_files = [f for f in dev_files if f.rsplit("/", 1)[-1].lower() in names]
     matched_comps = [c for c in issue.get("components", []) if c in dev_comps]
 
     # AI-layer domain fit (Step 6): issue classification vs cached dev profile.
@@ -90,6 +93,24 @@ def explain(issue: dict, profile: dict, signals: dict) -> dict:
                        f"Issue domains: {issue_names}; {dev} has no cached AI domain profile")
         },
     }
+
+    if "s8_active_90d" in signals:
+        hits, recent = signals.get("neighbor_hits", 0), signals.get("resolved_90d", 0)
+        evidence["past_issue_similarity"] = {
+            "value": s2,
+            "label": f"Similar issues: resolved {hits} of the 20 most similar",
+            "detail": f"Similarity vote of {pct(s2)} relative to the strongest candidate",
+        }
+        evidence["recent_activity"] = {
+            "value": signals["s8_active_90d"],
+            "label": f"Recent work: {recent} issue(s) resolved in the last 90 days",
+            "detail": "Scaled against the most active candidate",
+        }
+        evidence["history"] = {
+            "value": signals.get("s9_history", 0),
+            "label": f"Track record: {resolved_count} issue(s) resolved in total",
+            "detail": "Scaled against the most experienced candidate",
+        }
 
     # Auto-generate summary sentence
     parts = []

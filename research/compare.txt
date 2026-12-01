@@ -1,0 +1,37 @@
+alpha bert [0]
+alpha gcn [0.1, 0.2]
+picked {'bm25': 'bm25', 'rnn': 'rnn@20', 'gcn': 'gcn@50', 'bert': 'bert@3'} {'bert@10': 0.344, 'bert@3': 0.366, 'bert@6': 0.366, 'bm25': 0.386, 'gcn@100': 0.302, 'gcn@200': 0.288, 'gcn@50': 0.316, 'rnn@10': 0.366, 'rnn@20': 0.375, 'rnn@40': 0.36}
+Revised + embedding, cross-project            [40.12  64.961 73.672  0.552] self 0.538 other 0.536
+LambdaMART                                    [39.312 63.716 73.499  0.544] self 0.538 other 0.528
+GitAssign-R + Graph (LightGCN)                [38.252 62.692 72.555  0.534] self 0.501 other 0.528
+GitAssign-R + Fine-tuned DistilRoBERTa        [37.738 62.052 71.997  0.53 ] self 0.5 other 0.523
+Revised signals, cross-project                [37.738 62.052 71.997  0.53 ] self 0.5 other 0.523
+Most frequent (90 d)                          [35.009 58.737 65.926  0.488] self 0.428 other 0.494
+BM25 kNN                                      [32.505 50.875 57.401  0.436] self 0.476 other 0.395
+Fine-tuned DistilRoBERTa                      [26.815 47.889 54.835  0.399] self 0.349 other 0.399
+BiLSTM-attention                              [20.641 43.128 51.139  0.349] self 0.299 other 0.348
+Graph (LightGCN)                              [21.414 37.457 45.042  0.324] self 0.304 other 0.307
+== diff
+Revised signals, cross-project vs BM25 kNN: +0.094 [+0.077,+0.111] 14/0 sig 12/0 p=0.0001
+Revised signals, cross-project vs BiLSTM-attention: +0.181 [+0.165,+0.197] 14/0 sig 13/0 p=0.0001
+Revised signals, cross-project vs Graph (LightGCN): +0.206 [+0.186,+0.226] 14/0 sig 14/0 p=0.0001
+Revised signals, cross-project vs Fine-tuned DistilRoBERTa: +0.131 [+0.116,+0.146] 14/0 sig 13/0 p=0.0001
+Revised signals, cross-project vs LambdaMART: -0.014 [-0.024,-0.004] 3/11 sig 0/1 p=0.0067
+GitAssign-R + Fine-tuned DistilRoBERTa vs Revised signals, cross-project: +0.000 [+0.000,+0.000] 0/0 sig 0/0 p=nan
+GitAssign-R + Graph (LightGCN) vs Revised signals, cross-project: +0.004 [-0.001,+0.008] 8/6 sig 0/1 p=0.2958
+== diff_other
+Revised signals, cross-project vs BM25 kNN: +0.129 [+0.105,+0.152] 14/0 sig 14/0 p=0.0001
+Revised signals, cross-project vs BiLSTM-attention: +0.175 [+0.153,+0.197] 14/0 sig 12/0 p=0.0001
+Revised signals, cross-project vs Graph (LightGCN): +0.216 [+0.191,+0.241] 14/0 sig 14/0 p=0.0001
+Revised signals, cross-project vs Fine-tuned DistilRoBERTa: +0.124 [+0.103,+0.146] 14/0 sig 9/0 p=0.0001
+Revised signals, cross-project vs LambdaMART: -0.004 [-0.017,+0.008] 4/10 sig 0/1 p=0.3258
+GitAssign-R + Fine-tuned DistilRoBERTa vs Revised signals, cross-project: +0.000 [+0.000,+0.000] 0/0 sig 0/0 p=nan
+GitAssign-R + Graph (LightGCN) vs Revised signals, cross-project: +0.005 [-0.001,+0.011] 8/6 sig 2/1 p=0.2958
+== f90
+BM25 kNN vs Most frequent (90 d): -0.053 [-0.074,-0.030] 4/10 sig 0/3 p=0.0166
+BiLSTM-attention vs Most frequent (90 d): -0.139 [-0.159,-0.120] 1/13 sig 0/9 p=0.0002
+Graph (LightGCN) vs Most frequent (90 d): -0.165 [-0.188,-0.142] 0/14 sig 0/11 p=0.0001
+Fine-tuned DistilRoBERTa vs Most frequent (90 d): -0.090 [-0.109,-0.070] 1/13 sig 0/6 p=0.0031
+LambdaMART vs Most frequent (90 d): +0.056 [+0.041,+0.071] 13/1 sig 6/1 p=0.0017
+GitAssign-R + Fine-tuned DistilRoBERTa vs Most frequent (90 d): +0.042 [+0.028,+0.055] 12/2 sig 9/1 p=0.0107
+GitAssign-R + Graph (LightGCN) vs Most frequent (90 d): +0.045 [+0.031,+0.059] 12/2 sig 8/1 p=0.0134

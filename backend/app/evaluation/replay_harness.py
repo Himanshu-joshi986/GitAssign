@@ -1,5 +1,8 @@
 """
-Historical replay harness — no future data leaks.
+Historical replay harness — history is cut off at issue creation.
+
+Limitation: labels, titles and bodies are read as stored now, so labels added
+during triage can leak. research/replay.py rebuilds labels from events instead.
 
 For each test issue:
   1. Build developer profiles using ONLY data before issue.created_at
@@ -86,10 +89,13 @@ def run_replay(
 
     engine = ScoringEngine()
     if signals_config:
+        engine.weights["ranker"] = "linear-v1"
+        engine.weights["w7_domain_match"] = 0.0
         engine.weights.update(signals_config)
     # The database stores current assignees, not assignment event history, so
     # historical workload cannot be reconstructed without future leakage.
     engine.weights["w6_workload_penalty"] = 0.0
+    engine.weights["revised"] = {**(engine.weights.get("revised") or {}), "workload": 0.0}
 
     hits1 = hits3 = hits5 = 0
     reciprocal_ranks = []

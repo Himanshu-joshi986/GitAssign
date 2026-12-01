@@ -271,7 +271,18 @@ Edit the file and restart, or remount it with Compose — no retraining required
 
 ## Scoring model
 
-Each issue–developer pair receives a weighted score:
+The default ranker is **GitAssign-R** (`"ranker": "gitassign-r"` in `weights.json`):
+
+```text
+S(i, d) = 0.320 · Recency            + 0.246 · FileMatch (basename, case-insensitive)
+        + 0.148 · ResolvedLast90Days + 0.109 · ResolvedInTotal
+        + 0.104 · NeighbourVotes     + 0.050 · ComponentOverlap
+        + 0.018 · TextSimilarity     - 0.006 · CurrentWorkload
+```
+
+Weights were selected on validation data of 14 public repositories; see `research/`.
+The AI domain signal was not part of that evaluation and has weight 0 in this ranker;
+set `revised.domain` to enable it. Set `"ranker": "linear-v1"` for the original score:
 
 ```text
 S(i, d) = w1 · TextSimilarity
