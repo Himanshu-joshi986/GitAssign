@@ -1,0 +1,214 @@
+JabRef/jabref {'issues': 2814, 'prs': 7740, 'linked': 1517, 'fixfirst': 20, 'botlinks': 8, 'devs': 564, 'sec': 42.1, 'test': 293, 'elig': 145, 'val': 105, 'cov': 49.5, 'cands': 618.0, 'selff': np.float64(26.2), 'topshare': 20.7, 'ment': np.float64(23.4), 'fnz': np.float64(0.0), 'fixnz': np.float64(21.4), 'c0': np.float64(49.0), 'cf': np.float64(93.8), 'uncov_new': 148}
+cli/cli {'issues': 6715, 'prs': 3299, 'linked': 1309, 'fixfirst': 47, 'botlinks': 14, 'devs': 342, 'sec': 29.9, 'test': 246, 'elig': 190, 'val': 129, 'cov': 77.2, 'cands': 552.5, 'selff': np.float64(37.9), 'topshare': 23.2, 'ment': np.float64(21.1), 'fnz': np.float64(6.8), 'fixnz': np.float64(20.0), 'c0': np.float64(91.1), 'cf': np.float64(92.1), 'uncov_new': 56}
+dotnet/efcore {'issues': 11145, 'prs': 7910, 'linked': 1993, 'fixfirst': 30, 'botlinks': 140, 'devs': 170, 'sec': 49.9, 'test': 385, 'elig': 269, 'val': 335, 'cov': 69.9, 'cands': 216.0, 'selff': np.float64(40.9), 'topshare': 43.5, 'ment': np.float64(22.7), 'fnz': np.float64(0.0), 'fixnz': np.float64(19.0), 'c0': np.float64(86.2), 'cf': np.float64(99.6), 'uncov_new': 116}
+eslint/eslint {'issues': 3614, 'prs': 3050, 'linked': 799, 'fixfirst': 8, 'botlinks': 3, 'devs': 179, 'sec': 17.1, 'test': 155, 'elig': 123, 'val': 133, 'cov': 79.4, 'cands': 390.0, 'selff': np.float64(48.0), 'topshare': 21.1, 'ment': np.float64(27.6), 'fnz': np.float64(7.3), 'fixnz': np.float64(19.5), 'c0': np.float64(80.5), 'cf': np.float64(100.0), 'uncov_new': 32}
+hashicorp/terraform {'issues': 8003, 'prs': 6124, 'linked': 898, 'fixfirst': 13, 'botlinks': 1, 'devs': 120, 'sec': 18.0, 'test': 175, 'elig': 150, 'val': 149, 'cov': 85.7, 'cands': 577.0, 'selff': np.float64(6.0), 'topshare': 30.7, 'ment': np.float64(40.0), 'fnz': np.float64(7.3), 'fixnz': np.float64(39.3), 'c0': np.float64(89.3), 'cf': np.float64(97.3), 'uncov_new': 25}
+matplotlib/matplotlib {'issues': 5343, 'prs': 9304, 'linked': 1676, 'fixfirst': 33, 'botlinks': 2, 'devs': 402, 'sec': 68.1, 'test': 331, 'elig': 215, 'val': 222, 'cov': 65.0, 'cands': 740.0, 'selff': np.float64(26.5), 'topshare': 20.9, 'ment': np.float64(35.8), 'fnz': np.float64(5.6), 'fixnz': np.float64(34.4), 'c0': np.float64(34.9), 'cf': np.float64(69.8), 'uncov_new': 116}
+pallets/click {'issues': 925, 'prs': 776, 'linked': 240, 'fixfirst': 2, 'botlinks': 2, 'devs': 109, 'sec': 1.9, 'test': 48, 'elig': 40, 'val': 25, 'cov': 83.3, 'cands': 190.0, 'selff': np.float64(30.0), 'topshare': 75.0, 'ment': np.float64(60.0), 'fnz': np.float64(12.5), 'fixnz': np.float64(27.5), 'c0': np.float64(5.0), 'cf': np.float64(82.5), 'uncov_new': 8}
+prettier/prettier {'issues': 3569, 'prs': 7803, 'linked': 805, 'fixfirst': 16, 'botlinks': 13, 'devs': 139, 'sec': 11.7, 'test': 156, 'elig': 118, 'val': 124, 'cov': 75.6, 'cands': 344.0, 'selff': np.float64(30.5), 'topshare': 64.4, 'ment': np.float64(22.0), 'fnz': np.float64(1.7), 'fixnz': np.float64(12.7), 'c0': np.float64(44.9), 'cf': np.float64(94.1), 'uncov_new': 38}
+pytest-dev/pytest {'issues': 2876, 'prs': 3879, 'linked': 720, 'fixfirst': 12, 'botlinks': 3, 'devs': 311, 'sec': 10.8, 'test': 142, 'elig': 67, 'val': 80, 'cov': 47.2, 'cands': 490.0, 'selff': np.float64(37.3), 'topshare': 40.3, 'ment': np.float64(61.2), 'fnz': np.float64(13.4), 'fixnz': np.float64(46.3), 'c0': np.float64(23.9), 'cf': np.float64(53.7), 'uncov_new': 75}
+rust-lang/rust-clippy {'issues': 6201, 'prs': 5621, 'linked': 2603, 'fixfirst': 49, 'botlinks': 33, 'devs': 491, 'sec': 142.2, 'test': 502, 'elig': 375, 'val': 374, 'cov': 74.7, 'cands': 691.0, 'selff': np.float64(12.8), 'topshare': 37.3, 'ment': np.float64(72.0), 'fnz': np.float64(34.7), 'fixnz': np.float64(62.9), 'c0': np.float64(92.5), 'cf': np.float64(96.5), 'uncov_new': 127}
+scikit-learn/scikit-learn {'issues': 5455, 'prs': 9274, 'linked': 1704, 'fixfirst': 49, 'botlinks': 10, 'devs': 577, 'sec': 97.4, 'test': 326, 'elig': 215, 'val': 244, 'cov': 66.0, 'cands': 1640.0, 'selff': np.float64(35.8), 'topshare': 14.4, 'ment': np.float64(35.8), 'fnz': np.float64(11.2), 'fixnz': np.float64(34.0), 'c0': np.float64(97.7), 'cf': np.float64(80.5), 'uncov_new': 111}
+scrapy/scrapy {'issues': 1275, 'prs': 1809, 'linked': 548, 'fixfirst': 8, 'botlinks': 3, 'devs': 166, 'sec': 5.4, 'test': 107, 'elig': 60, 'val': 59, 'cov': 56.1, 'cands': 292.5, 'selff': np.float64(60.0), 'topshare': 61.7, 'ment': np.float64(26.7), 'fnz': np.float64(10.0), 'fixnz': np.float64(21.7), 'c0': np.float64(61.7), 'cf': np.float64(66.7), 'uncov_new': 47}
+tokio-rs/tokio {'issues': 1990, 'prs': 3135, 'linked': 655, 'fixfirst': 2, 'botlinks': 2, 'devs': 292, 'sec': 10.8, 'test': 130, 'elig': 64, 'val': 83, 'cov': 49.2, 'cands': 699.5, 'selff': np.float64(29.7), 'topshare': 29.7, 'ment': np.float64(51.6), 'fnz': np.float64(10.9), 'fixnz': np.float64(40.6), 'c0': np.float64(81.2), 'cf': np.float64(100.0), 'uncov_new': 66}
+vitejs/vite {'issues': 8960, 'prs': 7004, 'linked': 1839, 'fixfirst': 53, 'botlinks': 64, 'devs': 462, 'sec': 113.6, 'test': 355, 'elig': 252, 'val': 275, 'cov': 71.0, 'cands': 1151.0, 'selff': np.float64(15.5), 'topshare': 52.8, 'ment': np.float64(66.3), 'fnz': np.float64(6.0), 'fixnz': np.float64(57.9), 'c0': np.float64(80.2), 'cf': np.float64(88.9), 'uncov_new': 103}
+TOTAL {'issues': 68885, 'prs': 76728, 'linked': 17306, 'test': 3351, 'elig': 2283}
+
+== macro
+Reporter, then freq. 90 d                [49.465 71.97  77.347  0.618] | self [99.749  0.998] other [25.775  0.44 ]
+Revised + embedding, cross-project       [40.12  64.961 73.672  0.552] | self [39.789  0.538] other [37.276  0.536]
+Revised signals, tuned per project       [39.012 63.253 71.555  0.536] | self [36.664  0.505] other [36.879  0.526]
+Revised signals, cross-project           [37.738 62.052 71.997  0.53 ] | self [35.839  0.5  ] other [35.954  0.523]
+Most frequent (90 d)                     [35.009 58.737 65.926  0.488] | self [29.573  0.428] other [34.96   0.494]
+Original signals, cross-project          [30.968 56.485 67.761  0.473] | self [38.162  0.524] other [25.672  0.437]
+Original signals, tuned per project      [29.517 55.304 65.967  0.459] | self [36.041  0.511] other [25.33   0.427]
+Ablation D                               [28.539 51.75  62.985  0.439] | self [37.265  0.499] other [22.559  0.396]
+TF-IDF kNN                               [29.025 46.009 52.777  0.397] | self [30.567  0.413] other [25.588  0.362]
+Most frequent (all)                      [26.026 43.757 55.033  0.389] | self [23.375  0.342] other [24.258  0.383]
+Embedding kNN                            [27.016 46.467 52.721  0.385] | self [26.457  0.375] other [24.631  0.364]
+Last active                              [20.045 44.811 57.327  0.372] | self [25.882  0.419] other [17.084  0.347]
+Linear SVM                               [26.242 43.22  49.125  0.365] | self [27.596  0.369] other [23.259  0.341]
+Shipped - workload                       [21.064 40.908 51.834  0.354] | self [31.744  0.448] other [14.201  0.296]
+Shipped, max past                        [19.549 38.266 50.111  0.336] | self [27.853  0.403] other [13.873  0.287]
+Ablation E                               [19.236 37.57  49.116  0.331] | self [30.454  0.435] other [12.295  0.269]
+Shipped, leaky labels                    [16.898 33.369 44.214  0.297] | self [20.955  0.33 ] other [13.288  0.262]
+Naive Bayes                              [16.8   33.539 42.     0.285] | self [17.635  0.29 ] other [15.196  0.272]
+Shipped - past-issue                     [16.062 30.469 41.667  0.284] | self [20.857  0.328] other [12.514  0.249]
+Shipped, repaired file match             [16.194 30.499 41.423  0.282] | self [20.702  0.322] other [12.461  0.248]
+Shipped, corpus-IDF past                 [12.046 26.605 36.867  0.243] | self [18.805  0.312] other [7.864 0.197]
+Shipped - file                           [12.442 26.435 36.072  0.241] | self [19.906  0.313] other [7.438 0.192]
+Shipped (6 signals)                      [12.369 26.242 35.977  0.24 ] | self [19.713  0.312] other [7.438 0.19 ]
+Ablation B                               [12.519 26.402 34.747  0.239] | self [20.831  0.322] other [7.763 0.189]
+Ablation C                               [12.388 25.978 34.139  0.236] | self [20.682  0.321] other [7.605 0.186]
+Shipped - text                           [ 9.38  23.328 32.518  0.207] | self [13.717  0.265] other [7.124 0.17 ]
+TF-IDF profile                           [ 9.45  19.448 27.444  0.189] | self [14.876  0.241] other [6.437 0.159]
+Ablation A                               [ 9.45  19.448 27.444  0.189] | self [14.876  0.241] other [6.437 0.159]
+Shipped - component                      [ 8.796 18.531 26.276  0.183] | self [13.258  0.218] other [6.098 0.157]
+Shipped - recency                        [ 5.253 11.176 15.573  0.119] | self [10.692  0.19 ] other [2.382 0.079]
+Random                                   [0.227 0.682 1.136 0.015] | self  other 
+
+== ALL
+{'a': 'Shipped (6 signals)', 'b': 'TF-IDF profile', 'd': 0.0506, 'lo': 0.0364, 'hi': 0.0648, 'win': 12, 'lose': 2, 'sigwin': 8, 'siglose': 2, 'prepo': 0.0031}
+{'a': 'Shipped (6 signals)', 'b': 'Most frequent (90 d)', 'd': -0.2487, 'lo': -0.2718, 'hi': -0.2257, 'win': 0, 'lose': 14, 'sigwin': 0, 'siglose': 11, 'prepo': 0.0001}
+{'a': 'Shipped (6 signals)', 'b': 'Most frequent (all)', 'd': -0.1494, 'lo': -0.1703, 'hi': -0.1291, 'win': 3, 'lose': 11, 'sigwin': 1, 'siglose': 8, 'prepo': 0.0067}
+{'a': 'Shipped (6 signals)', 'b': 'Last active', 'd': -0.132, 'lo': -0.1533, 'hi': -0.1114, 'win': 2, 'lose': 12, 'sigwin': 0, 'siglose': 9, 'prepo': 0.0052}
+{'a': 'Shipped (6 signals)', 'b': 'Linear SVM', 'd': -0.1257, 'lo': -0.1473, 'hi': -0.1043, 'win': 3, 'lose': 11, 'sigwin': 2, 'siglose': 7, 'prepo': 0.0245}
+{'a': 'Shipped (6 signals)', 'b': 'TF-IDF kNN', 'd': -0.1569, 'lo': -0.1767, 'hi': -0.1373, 'win': 2, 'lose': 12, 'sigwin': 1, 'siglose': 7, 'prepo': 0.0009}
+{'a': 'Shipped (6 signals)', 'b': 'Embedding kNN', 'd': -0.1454, 'lo': -0.1665, 'hi': -0.1244, 'win': 3, 'lose': 11, 'sigwin': 0, 'siglose': 7, 'prepo': 0.0017}
+{'a': 'Revised signals, cross-project', 'b': 'Shipped (6 signals)', 'd': 0.2902, 'lo': 0.2698, 'hi': 0.3096, 'win': 14, 'lose': 0, 'sigwin': 14, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Revised signals, cross-project', 'b': 'Most frequent (90 d)', 'd': 0.0415, 'lo': 0.0275, 'hi': 0.0548, 'win': 12, 'lose': 2, 'sigwin': 9, 'siglose': 1, 'prepo': 0.0107}
+{'a': 'Revised signals, cross-project', 'b': 'Linear SVM', 'd': 0.1645, 'lo': 0.147, 'hi': 0.1821, 'win': 14, 'lose': 0, 'sigwin': 14, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Revised signals, cross-project', 'b': 'Embedding kNN', 'd': 0.1448, 'lo': 0.1276, 'hi': 0.1624, 'win': 14, 'lose': 0, 'sigwin': 12, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Revised signals, cross-project', 'b': 'Original signals, cross-project', 'd': 0.0569, 'lo': 0.0414, 'hi': 0.0724, 'win': 12, 'lose': 2, 'sigwin': 4, 'siglose': 0, 'prepo': 0.0031}
+{'a': 'Original signals, cross-project', 'b': 'Shipped (6 signals)', 'd': 0.2333, 'lo': 0.2163, 'hi': 0.2503, 'win': 14, 'lose': 0, 'sigwin': 14, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Original signals, cross-project', 'b': 'Most frequent (90 d)', 'd': -0.0154, 'lo': -0.0357, 'hi': 0.0053, 'win': 7, 'lose': 7, 'sigwin': 1, 'siglose': 3, 'prepo': 0.7609}
+{'a': 'Revised signals, tuned per project', 'b': 'Revised signals, cross-project', 'd': 0.0056, 'lo': -0.0062, 'hi': 0.0172, 'win': 7, 'lose': 7, 'sigwin': 1, 'siglose': 0, 'prepo': 0.7148}
+{'a': 'Revised + embedding, cross-project', 'b': 'Revised signals, cross-project', 'd': 0.0222, 'lo': 0.0132, 'hi': 0.0312, 'win': 12, 'lose': 2, 'sigwin': 2, 'siglose': 0, 'prepo': 0.0052}
+{'a': 'Ablation B', 'b': 'Ablation A', 'd': 0.0495, 'lo': 0.0411, 'hi': 0.0583, 'win': 14, 'lose': 0, 'sigwin': 13, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Ablation C', 'b': 'Ablation B', 'd': -0.0025, 'lo': -0.0045, 'hi': -0.0009, 'win': 3, 'lose': 11, 'sigwin': 0, 'siglose': 2, 'prepo': 0.0203}
+{'a': 'Ablation D', 'b': 'Ablation C', 'd': 0.2024, 'lo': 0.1887, 'hi': 0.216, 'win': 14, 'lose': 0, 'sigwin': 14, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Ablation E', 'b': 'Ablation D', 'd': -0.1073, 'lo': -0.1186, 'hi': -0.0965, 'win': 0, 'lose': 14, 'sigwin': 0, 'siglose': 14, 'prepo': 0.0001}
+{'a': 'Shipped (6 signals)', 'b': 'Shipped - text', 'd': 0.0329, 'lo': 0.0206, 'hi': 0.0457, 'win': 11, 'lose': 3, 'sigwin': 6, 'siglose': 0, 'prepo': 0.0107}
+{'a': 'Shipped (6 signals)', 'b': 'Shipped - past-issue', 'd': -0.0447, 'lo': -0.0529, 'hi': -0.037, 'win': 0, 'lose': 14, 'sigwin': 0, 'siglose': 14, 'prepo': 0.0001}
+{'a': 'Shipped (6 signals)', 'b': 'Shipped - component', 'd': 0.0569, 'lo': 0.0481, 'hi': 0.0659, 'win': 14, 'lose': 0, 'sigwin': 13, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Shipped (6 signals)', 'b': 'Shipped - file', 'd': -0.0016, 'lo': -0.0033, 'hi': -0.0001, 'win': 2, 'lose': 9, 'sigwin': 0, 'siglose': 0, 'prepo': 0.0409}
+{'a': 'Shipped (6 signals)', 'b': 'Shipped - recency', 'd': 0.1208, 'lo': 0.1096, 'hi': 0.1324, 'win': 14, 'lose': 0, 'sigwin': 14, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Shipped (6 signals)', 'b': 'Shipped - workload', 'd': -0.1145, 'lo': -0.1261, 'hi': -0.103, 'win': 1, 'lose': 13, 'sigwin': 1, 'siglose': 13, 'prepo': 0.0002}
+{'a': 'Shipped, leaky labels', 'b': 'Shipped (6 signals)', 'd': 0.0573, 'lo': 0.0476, 'hi': 0.0675, 'win': 13, 'lose': 1, 'sigwin': 9, 'siglose': 0, 'prepo': 0.0002}
+{'a': 'Shipped, corpus-IDF past', 'b': 'Shipped (6 signals)', 'd': 0.0031, 'lo': -0.0024, 'hi': 0.0084, 'win': 9, 'lose': 5, 'sigwin': 9, 'siglose': 1, 'prepo': 0.2412}
+{'a': 'Shipped, max past', 'b': 'Shipped (6 signals)', 'd': 0.0964, 'lo': 0.0853, 'hi': 0.1076, 'win': 14, 'lose': 0, 'sigwin': 12, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Shipped, repaired file match', 'b': 'Shipped (6 signals)', 'd': 0.0424, 'lo': 0.0337, 'hi': 0.0513, 'win': 13, 'lose': 1, 'sigwin': 7, 'siglose': 0, 'prepo': 0.0002}
+
+== NON-SELF
+{'a': 'Shipped (6 signals)', 'b': 'TF-IDF profile', 'd': 0.0307, 'lo': 0.0153, 'hi': 0.0473, 'win': 9, 'lose': 5, 'sigwin': 6, 'siglose': 2, 'prepo': 0.0785}
+{'a': 'Shipped (6 signals)', 'b': 'Most frequent (90 d)', 'd': -0.3041, 'lo': -0.33, 'hi': -0.277, 'win': 0, 'lose': 14, 'sigwin': 0, 'siglose': 13, 'prepo': 0.0001}
+{'a': 'Shipped (6 signals)', 'b': 'Most frequent (all)', 'd': -0.1928, 'lo': -0.2173, 'hi': -0.1685, 'win': 2, 'lose': 12, 'sigwin': 0, 'siglose': 8, 'prepo': 0.0017}
+{'a': 'Shipped (6 signals)', 'b': 'Last active', 'd': -0.1567, 'lo': -0.1809, 'hi': -0.1329, 'win': 3, 'lose': 11, 'sigwin': 1, 'siglose': 9, 'prepo': 0.0023}
+{'a': 'Shipped (6 signals)', 'b': 'Linear SVM', 'd': -0.1508, 'lo': -0.1768, 'hi': -0.124, 'win': 2, 'lose': 12, 'sigwin': 2, 'siglose': 7, 'prepo': 0.0134}
+{'a': 'Shipped (6 signals)', 'b': 'TF-IDF kNN', 'd': -0.1722, 'lo': -0.1976, 'hi': -0.1462, 'win': 2, 'lose': 12, 'sigwin': 1, 'siglose': 6, 'prepo': 0.0009}
+{'a': 'Shipped (6 signals)', 'b': 'Embedding kNN', 'd': -0.1736, 'lo': -0.2005, 'hi': -0.1459, 'win': 2, 'lose': 12, 'sigwin': 0, 'siglose': 6, 'prepo': 0.0006}
+{'a': 'Revised signals, cross-project', 'b': 'Shipped (6 signals)', 'd': 0.3332, 'lo': 0.3093, 'hi': 0.3581, 'win': 14, 'lose': 0, 'sigwin': 14, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Revised signals, cross-project', 'b': 'Most frequent (90 d)', 'd': 0.0291, 'lo': 0.0132, 'hi': 0.0448, 'win': 10, 'lose': 4, 'sigwin': 5, 'siglose': 1, 'prepo': 0.1353}
+{'a': 'Revised signals, cross-project', 'b': 'Linear SVM', 'd': 0.1824, 'lo': 0.1581, 'hi': 0.2062, 'win': 14, 'lose': 0, 'sigwin': 12, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Revised signals, cross-project', 'b': 'Embedding kNN', 'd': 0.1596, 'lo': 0.1346, 'hi': 0.184, 'win': 14, 'lose': 0, 'sigwin': 12, 'siglose': 0, 'prepo': 0.0001}
+{'a': 'Revised signals, cross-project', 'b': 'Original signals, cross-project', 'd': 0.0866, 'lo': 0.0673, 'hi': 0.106, 'win': 13, 'lose': 1, 'sigwin': 6, 'siglose': 0, 'prepo': 0.0004}
+{'a': 'Original signals, cross-project', 'b': 'Shipped (6 signals)', 'd': 0.2467, 'lo': 0.2258, 'hi': 0.2676, 'win': 13, 'lose': 1, 'sigwin': 13, 'siglose': 0, 'prepo': 0.0002}
+{'a': 'Original signals, cross-project', 'b': 'Most frequent (90 d)', 'd': -0.0574, 'lo': -0.0812, 'hi': -0.0336, 'win': 4, 'lose': 10, 'sigwin': 0, 'siglose': 3, 'prepo': 0.058}
+{'a': 'Revised signals, tuned per project', 'b': 'Revised signals, cross-project', 'd': 0.0028, 'lo': -0.0121, 'hi': 0.0179, 'win': 5, 'lose': 9, 'sigwin': 1, 'siglose': 0, 'prepo': 0.8077}
+{'a': 'Revised + embedding, cross-project', 'b': 'Revised signals, cross-project', 'd': 0.0128, 'lo': 0.0021, 'hi': 0.0235, 'win': 11, 'lose': 3, 'sigwin': 2, 'siglose': 0, 'prepo': 0.0906}
+{'Most frequent (90 d)': [62.75707617170837, 5.214285714285714], 'Shipped (6 signals)': [16.319642832668958, 56.42857142857143], 'TF-IDF profile': [9.557332619483926, 78.5], 'Revised signals, cross-project': [70.7946002296559, 5.571428571428571], 'Linear SVM': [56.96153363880312, 14.214285714285714]} 37.700497265142914
+{
+"orig": {
+"feats": [
+"T",
+"P",
+"C0",
+"F",
+"R",
+"W"
+],
+"glob": [
+0.33214515447616577,
+0.014980257488787174,
+0.04832187294960022,
+0.12347181141376495,
+0.4742937386035919,
+0.006787168327718973
+],
+"loro_mean": [
+0.33214518427848816,
+0.014980257488787174,
+0.04832186922430992,
+0.12347181886434555,
+0.4742937386035919,
+0.006787168327718973
+],
+"n_distinct": 1
+},
+"rev": {
+"feats": [
+"T",
+"kn",
+"C0",
+"Ffix",
+"R",
+"W",
+"A90",
+"Aall"
+],
+"glob": [
+0.01803683489561081,
+0.10419057309627533,
+0.049596790224313736,
+0.24569648504257202,
+0.31958693265914917,
+0.006057222839444876,
+0.1483011543750763,
+0.10853399336338043
+],
+"loro_mean": [
+0.03283948823809624,
+0.10291298478841782,
+0.027575569227337837,
+0.1380867213010788,
+0.3882034122943878,
+0.0036544338800013065,
+0.19962181150913239,
+0.10710557550191879
+],
+"n_distinct": 4
+},
+"reve": {
+"feats": [
+"T",
+"kn",
+"C0",
+"Ffix",
+"R",
+"W",
+"A90",
+"Aall",
+"em"
+],
+"glob": [
+0.3253585994243622,
+0.039704229682683945,
+0.023524632677435875,
+4.432163507317455e-07,
+0.3532571494579315,
+0.017634885385632515,
+0.11068452894687653,
+0.008213534951210022,
+0.1216219887137413
+],
+"loro_mean": [
+0.3105413317680359,
+0.037106044590473175,
+0.02603389136493206,
+0.0014104906003922224,
+0.3604467213153839,
+0.016375673934817314,
+0.11468435078859329,
+0.013547012582421303,
+0.11985445022583008
+],
+"n_distinct": 2
+}
+}
+
+== MRR per repo
+['Most frequent (90 d)', 'TF-IDF profile', 'Linear SVM', 'Shipped (6 signals)', 'Original signals, cross-project', 'Revised signals, cross-project']
+JabRef/jabref [0.34, 0.09, 0.271, 0.142, 0.369, 0.418]
+cli/cli [0.387, 0.142, 0.131, 0.214, 0.499, 0.482]
+dotnet/efcore [0.56, 0.276, 0.494, 0.236, 0.576, 0.607]
+eslint/eslint [0.278, 0.165, 0.205, 0.192, 0.336, 0.29]
+hashicorp/terraform [0.416, 0.202, 0.406, 0.242, 0.403, 0.496]
+matplotlib/matplotlib [0.366, 0.136, 0.339, 0.187, 0.359, 0.402]
+pallets/click [0.797, 0.418, 0.236, 0.519, 0.688, 0.837]
+prettier/prettier [0.738, 0.244, 0.657, 0.25, 0.648, 0.771]
+pytest-dev/pytest [0.525, 0.13, 0.436, 0.155, 0.567, 0.612]
+rust-lang/rust-clippy [0.52, 0.122, 0.37, 0.095, 0.37, 0.426]
+scikit-learn/scikit-learn [0.291, 0.119, 0.242, 0.227, 0.238, 0.325]
+scrapy/scrapy [0.721, 0.356, 0.508, 0.512, 0.738, 0.756]
+tokio-rs/tokio [0.266, 0.131, 0.328, 0.21, 0.329, 0.374]
+vitejs/vite [0.632, 0.117, 0.491, 0.175, 0.502, 0.623]

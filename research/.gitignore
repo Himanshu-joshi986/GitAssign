@@ -1,0 +1,11 @@
+.hf/
+.tools/
+.venv/
+__pycache__/
+data/
+out/
+neural/
+lit/
+*.log
+*.tmp
+*.png

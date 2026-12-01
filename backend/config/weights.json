@@ -1,10 +1,22 @@
 {
-  "w1_text_similarity": 0.30,
-  "w2_past_issue_similarity": 0.20,
+  "w1_text_similarity": 0.3,
+  "w2_past_issue_similarity": 0.2,
   "w3_component_overlap": 0.15,
-  "w4_file_affinity": 0.10,
+  "w4_file_affinity": 0.1,
   "w5_recency": 0.05,
   "w6_workload_penalty": 0.05,
   "w7_domain_match": 0.15,
-  "capacity_limit": 3
+  "capacity_limit": 3,
+  "ranker": "gitassign-r",
+  "revised": {
+    "text": 0.018,
+    "neighbors": 0.1042,
+    "component": 0.0496,
+    "file": 0.2457,
+    "recency": 0.3196,
+    "workload": 0.0061,
+    "active_90d": 0.1483,
+    "history": 0.1085,
+    "domain": 0.0
+  }
 }

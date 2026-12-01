@@ -1,0 +1,642 @@
+{
+ "val": {
+  "bert@10": 0.3438216317949916,
+  "bert@3": 0.36601397992503637,
+  "bert@6": 0.3659197620332204,
+  "bm25": 0.3859573988632037,
+  "gcn@100": 0.3016413448297522,
+  "gcn@200": 0.28814219489644993,
+  "gcn@50": 0.31608905450301067,
+  "rnn@10": 0.3661919838254824,
+  "rnn@20": 0.37483875581243975,
+  "rnn@40": 0.3598971571533558
+ },
+ "pick": {
+  "bm25": "bm25",
+  "rnn": "rnn@20",
+  "gcn": "gcn@50",
+  "bert": "bert@3"
+ },
+ "res": {
+  "BM25 kNN": {
+   "all": [
+    32.505133132423445,
+    50.87529878603055,
+    57.40126451589212,
+    0.4358788328375977
+   ],
+   "self": [
+    36.10757707947717,
+    55.7437281931356,
+    63.348346027618355,
+    0.4763070075202817
+   ],
+   "other": [
+    28.292414989897345,
+    46.70802976154004,
+    52.60788587067243,
+    0.39471305145256375
+   ]
+  },
+  "BiLSTM-attention": {
+   "all": [
+    20.640843369731755,
+    43.12835600371938,
+    51.13933722562904,
+    0.3492177955134741
+   ],
+   "self": [
+    17.365981635288378,
+    36.7549923138046,
+    42.478611888019934,
+    0.2988029563898661
+   ],
+   "other": [
+    20.36363649612244,
+    42.84449562098647,
+    51.89447607604115,
+    0.34848828496102274
+   ]
+  },
+  "Graph (LightGCN)": {
+   "all": [
+    21.41415624843024,
+    37.457090172533476,
+    45.04182878476598,
+    0.32376040465054584
+   ],
+   "self": [
+    20.11956737243471,
+    34.26401087124931,
+    42.067699424953794,
+    0.3041867166773846
+   ],
+   "other": [
+    19.519534005924044,
+    36.06915563869365,
+    43.989127336066794,
+    0.307420141547992
+   ]
+  },
+  "Fine-tuned DistilRoBERTa": {
+   "all": [
+    26.815247511407055,
+    47.88914544871631,
+    54.8345197137476,
+    0.39855905155362775
+   ],
+   "self": [
+    23.815350144807258,
+    40.47657461621396,
+    46.9340062151009,
+    0.34916357060983966
+   ],
+   "other": [
+    26.432521763868777,
+    48.10864594552761,
+    55.60350115905495,
+    0.39880423317232994
+   ]
+  },
+  "LambdaMART": {
+   "all": [
+    39.312068703662,
+    63.7162244950451,
+    73.49889913466306,
+    0.5439985409201034
+   ],
+   "self": [
+    40.57799341922255,
+    60.26072761895369,
+    71.89832678578377,
+    0.537929921183591
+   ],
+   "other": [
+    36.39381556425013,
+    63.42991030251584,
+    73.59032155524349,
+    0.5276642060419245
+   ]
+  },
+  "GitAssign-R + Fine-tuned DistilRoBERTa": {
+   "all": [
+    37.73767283217905,
+    62.05170343352199,
+    71.99732698364221,
+    0.5299365852485375
+   ],
+   "self": [
+    35.83899563508012,
+    57.856658586093396,
+    67.35699335108345,
+    0.4998908513688491
+   ],
+   "other": [
+    35.953844833840705,
+    62.438077174486004,
+    72.90664005228255,
+    0.5232327053447813
+   ]
+  },
+  "GitAssign-R + Graph (LightGCN)": {
+   "all": [
+    38.25162986503198,
+    62.692188093963864,
+    72.5551762061766,
+    0.5336576417635667
+   ],
+   "self": [
+    35.87596277778831,
+    59.25017450124178,
+    68.38682713467662,
+    0.5013572050009338
+   ],
+   "other": [
+    36.624444076124504,
+    62.946795911447516,
+    73.34440858343645,
+    0.5279001868194982
+   ]
+  },
+  "Revised signals, cross-project": {
+   "all": [
+    37.73767283217905,
+    62.05170343352199,
+    71.99732698364221,
+    0.5299365852485375
+   ],
+   "self": [
+    35.83899563508012,
+    57.856658586093396,
+    67.35699335108345,
+    0.4998908513688491
+   ],
+   "other": [
+    35.953844833840705,
+    62.438077174486004,
+    72.90664005228255,
+    0.5232327053447813
+   ]
+  },
+  "Most frequent (90 d)": {
+   "all": [
+    35.0094668487013,
+    58.73704023405304,
+    65.92618517969072,
+    0.4884137431667729
+   ],
+   "self": [
+    29.572874090779017,
+    51.151538339603846,
+    58.71060209702366,
+    0.4282795169887875
+   ],
+   "other": [
+    34.959506768536,
+    60.43767093840658,
+    67.09085701423022,
+    0.4941001738362023
+   ]
+  },
+  "Revised + embedding, cross-project": {
+   "all": [
+    40.11971713571408,
+    64.96145746763275,
+    73.67241656828558,
+    0.5521642767125915
+   ],
+   "self": [
+    39.78938336135354,
+    62.90286914740527,
+    71.55643288185978,
+    0.538188046712445
+   ],
+   "other": [
+    37.27585567005301,
+    64.21646478166457,
+    73.70401051765205,
+    0.5360594003704737
+   ]
+  }
+ },
+ "per": {
+  "BM25 kNN": {
+   "JabRef/jabref": 0.331325784082534,
+   "cli/cli": 0.19647178052059755,
+   "dotnet/efcore": 0.5228291243049985,
+   "eslint/eslint": 0.28480029002325824,
+   "hashicorp/terraform": 0.418826221887437,
+   "matplotlib/matplotlib": 0.3498828895601506,
+   "pallets/click": 0.6270935122057436,
+   "prettier/prettier": 0.6921177211659174,
+   "pytest-dev/pytest": 0.49408738889384457,
+   "rust-lang/rust-clippy": 0.39467183992802757,
+   "scikit-learn/scikit-learn": 0.2960838604092496,
+   "scrapy/scrapy": 0.6036144181690273,
+   "tokio-rs/tokio": 0.3198257939702194,
+   "vitejs/vite": 0.5706730346053625
+  },
+  "BiLSTM-attention": {
+   "JabRef/jabref": 0.25062002120550286,
+   "cli/cli": 0.10476579226243553,
+   "dotnet/efcore": 0.45727018382193424,
+   "eslint/eslint": 0.1757297779346516,
+   "hashicorp/terraform": 0.38270981901267354,
+   "matplotlib/matplotlib": 0.3122373964296143,
+   "pallets/click": 0.44504201680672273,
+   "prettier/prettier": 0.5903067011065516,
+   "pytest-dev/pytest": 0.5343151006944119,
+   "rust-lang/rust-clippy": 0.22342510343342656,
+   "scikit-learn/scikit-learn": 0.1775279239539232,
+   "scrapy/scrapy": 0.5040834502874636,
+   "tokio-rs/tokio": 0.23632421412454158,
+   "vitejs/vite": 0.4946916361147848
+  },
+  "Graph (LightGCN)": {
+   "JabRef/jabref": 0.26681315056665095,
+   "cli/cli": 0.1053733141822706,
+   "dotnet/efcore": 0.44536755495482516,
+   "eslint/eslint": 0.1823730335579791,
+   "hashicorp/terraform": 0.3450987617873743,
+   "matplotlib/matplotlib": 0.31698142735028917,
+   "pallets/click": 0.4566020239834371,
+   "prettier/prettier": 0.5812614739268354,
+   "pytest-dev/pytest": 0.3447831663924815,
+   "rust-lang/rust-clippy": 0.20239590020522474,
+   "scikit-learn/scikit-learn": 0.21234244110239095,
+   "scrapy/scrapy": 0.4182448704996161,
+   "tokio-rs/tokio": 0.2115698804690493,
+   "vitejs/vite": 0.44343866612921723
+  },
+  "Fine-tuned DistilRoBERTa": {
+   "JabRef/jabref": 0.2607762262525345,
+   "cli/cli": 0.14881552229136186,
+   "dotnet/efcore": 0.5484319363217074,
+   "eslint/eslint": 0.15532065605368633,
+   "hashicorp/terraform": 0.3864623965191542,
+   "matplotlib/matplotlib": 0.35736215230316093,
+   "pallets/click": 0.5713172196796339,
+   "prettier/prettier": 0.6931678184519315,
+   "pytest-dev/pytest": 0.4992708978919277,
+   "rust-lang/rust-clippy": 0.382263245276501,
+   "scikit-learn/scikit-learn": 0.18489706986136226,
+   "scrapy/scrapy": 0.47034006404407747,
+   "tokio-rs/tokio": 0.34936426009936844,
+   "vitejs/vite": 0.5720372567043815
+  },
+  "LambdaMART": {
+   "JabRef/jabref": 0.44170092201554945,
+   "cli/cli": 0.4901518218328731,
+   "dotnet/efcore": 0.6133816361073953,
+   "eslint/eslint": 0.2885233945040409,
+   "hashicorp/terraform": 0.4904760320903438,
+   "matplotlib/matplotlib": 0.41986111882785443,
+   "pallets/click": 0.8805329670329671,
+   "prettier/prettier": 0.7784730207768159,
+   "pytest-dev/pytest": 0.637828283452496,
+   "rust-lang/rust-clippy": 0.47366394693449954,
+   "scikit-learn/scikit-learn": 0.3159825012125013,
+   "scrapy/scrapy": 0.7581172367937075,
+   "tokio-rs/tokio": 0.38774573882817887,
+   "vitejs/vite": 0.6395409524722234
+  },
+  "GitAssign-R + Fine-tuned DistilRoBERTa": {
+   "JabRef/jabref": 0.4182839818515662,
+   "cli/cli": 0.4817543244858809,
+   "dotnet/efcore": 0.6069816006295892,
+   "eslint/eslint": 0.2897131588409359,
+   "hashicorp/terraform": 0.49570467905020865,
+   "matplotlib/matplotlib": 0.4018884446995539,
+   "pallets/click": 0.8366071428571429,
+   "prettier/prettier": 0.7708901859940679,
+   "pytest-dev/pytest": 0.6123410309233254,
+   "rust-lang/rust-clippy": 0.42643390399669473,
+   "scikit-learn/scikit-learn": 0.325042116116187,
+   "scrapy/scrapy": 0.7562962962962964,
+   "tokio-rs/tokio": 0.3739119838221613,
+   "vitejs/vite": 0.6232633439159149
+  },
+  "GitAssign-R + Graph (LightGCN)": {
+   "JabRef/jabref": 0.40570689912973273,
+   "cli/cli": 0.4712155059335258,
+   "dotnet/efcore": 0.6114702516588737,
+   "eslint/eslint": 0.3012200721784153,
+   "hashicorp/terraform": 0.5029925983608248,
+   "matplotlib/matplotlib": 0.4116614787912688,
+   "pallets/click": 0.8532854864433812,
+   "prettier/prettier": 0.7698718983464746,
+   "pytest-dev/pytest": 0.6250941752792918,
+   "rust-lang/rust-clippy": 0.41741935222444815,
+   "scikit-learn/scikit-learn": 0.3221865049030686,
+   "scrapy/scrapy": 0.7535185185185186,
+   "tokio-rs/tokio": 0.40050927984010154,
+   "vitejs/vite": 0.6250549630820063
+  },
+  "Revised signals, cross-project": {
+   "JabRef/jabref": 0.4182839818515662,
+   "cli/cli": 0.4817543244858809,
+   "dotnet/efcore": 0.6069816006295892,
+   "eslint/eslint": 0.2897131588409359,
+   "hashicorp/terraform": 0.49570467905020865,
+   "matplotlib/matplotlib": 0.4018884446995539,
+   "pallets/click": 0.8366071428571429,
+   "prettier/prettier": 0.7708901859940679,
+   "pytest-dev/pytest": 0.6123410309233254,
+   "rust-lang/rust-clippy": 0.42643390399669473,
+   "scikit-learn/scikit-learn": 0.325042116116187,
+   "scrapy/scrapy": 0.7562962962962964,
+   "tokio-rs/tokio": 0.3739119838221613,
+   "vitejs/vite": 0.6232633439159149
+  },
+  "Most frequent (90 d)": {
+   "JabRef/jabref": 0.3403040805970626,
+   "cli/cli": 0.38733318709271086,
+   "dotnet/efcore": 0.559759742811492,
+   "eslint/eslint": 0.27816315367023337,
+   "hashicorp/terraform": 0.4162517677645447,
+   "matplotlib/matplotlib": 0.3662555105680647,
+   "pallets/click": 0.7968398082982462,
+   "prettier/prettier": 0.7379172336696589,
+   "pytest-dev/pytest": 0.5254799897391179,
+   "rust-lang/rust-clippy": 0.5200501076817177,
+   "scikit-learn/scikit-learn": 0.29125452522757106,
+   "scrapy/scrapy": 0.7208490022756842,
+   "tokio-rs/tokio": 0.2657081016423708,
+   "vitejs/vite": 0.6316261932963447
+  },
+  "Revised + embedding, cross-project": {
+   "JabRef/jabref": 0.4592760416167693,
+   "cli/cli": 0.5246163213963232,
+   "dotnet/efcore": 0.6299337031571094,
+   "eslint/eslint": 0.3309864931474186,
+   "hashicorp/terraform": 0.5030845408374734,
+   "matplotlib/matplotlib": 0.4287281963550985,
+   "pallets/click": 0.8510274327122154,
+   "prettier/prettier": 0.7734959955298937,
+   "pytest-dev/pytest": 0.5921407752107971,
+   "rust-lang/rust-clippy": 0.49611989211006524,
+   "scikit-learn/scikit-learn": 0.3401235691348478,
+   "scrapy/scrapy": 0.7485521885521887,
+   "tokio-rs/tokio": 0.41470380609542484,
+   "vitejs/vite": 0.6375109181206551
+  }
+ },
+ "diff": [
+  {
+   "a": "Revised signals, cross-project",
+   "b": "BM25 kNN",
+   "d": 0.0940577524109398,
+   "lo": 0.07732781518787989,
+   "hi": 0.11091673890405968,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 12,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Revised signals, cross-project",
+   "b": "BiLSTM-attention",
+   "d": 0.18071878973506342,
+   "lo": 0.16482970030213753,
+   "hi": 0.197019209789496,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 13,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Revised signals, cross-project",
+   "b": "Graph (LightGCN)",
+   "d": 0.20617618059799167,
+   "lo": 0.1864775679579627,
+   "hi": 0.2257438657097762,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 14,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Revised signals, cross-project",
+   "b": "Fine-tuned DistilRoBERTa",
+   "d": 0.13137753369490973,
+   "lo": 0.11562353911162308,
+   "hi": 0.14631955018274628,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 13,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Revised signals, cross-project",
+   "b": "LambdaMART",
+   "d": -0.014061955671565821,
+   "lo": -0.024178963686220873,
+   "hi": -0.004121034639747668,
+   "win": 3,
+   "lose": 11,
+   "sigwin": 0,
+   "siglose": 1,
+   "prepo": 0.0067138671875
+  },
+  {
+   "a": "GitAssign-R + Fine-tuned DistilRoBERTa",
+   "b": "Revised signals, cross-project",
+   "d": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "win": 0,
+   "lose": 0,
+   "sigwin": 0,
+   "siglose": 0,
+   "prepo": NaN
+  },
+  {
+   "a": "GitAssign-R + Graph (LightGCN)",
+   "b": "Revised signals, cross-project",
+   "d": 0.003721056515029042,
+   "lo": -0.000922240424616909,
+   "hi": 0.008387735556037229,
+   "win": 8,
+   "lose": 6,
+   "sigwin": 0,
+   "siglose": 1,
+   "prepo": 0.2957763671875
+  }
+ ],
+ "diff_other": [
+  {
+   "a": "Revised signals, cross-project",
+   "b": "BM25 kNN",
+   "d": 0.1285196538922175,
+   "lo": 0.10495756083324365,
+   "hi": 0.151501798801064,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 14,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Revised signals, cross-project",
+   "b": "BiLSTM-attention",
+   "d": 0.1747444203837585,
+   "lo": 0.1525549519786546,
+   "hi": 0.19652669178987292,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 12,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Revised signals, cross-project",
+   "b": "Graph (LightGCN)",
+   "d": 0.21581256379678923,
+   "lo": 0.1906603059151549,
+   "hi": 0.24112048802662497,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 14,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Revised signals, cross-project",
+   "b": "Fine-tuned DistilRoBERTa",
+   "d": 0.1244284721724513,
+   "lo": 0.10287865155759406,
+   "hi": 0.14594435987551657,
+   "win": 14,
+   "lose": 0,
+   "sigwin": 9,
+   "siglose": 0,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Revised signals, cross-project",
+   "b": "LambdaMART",
+   "d": -0.004431500697143279,
+   "lo": -0.017087392848352208,
+   "hi": 0.007742060164219814,
+   "win": 4,
+   "lose": 10,
+   "sigwin": 0,
+   "siglose": 1,
+   "prepo": 0.3258056640625
+  },
+  {
+   "a": "GitAssign-R + Fine-tuned DistilRoBERTa",
+   "b": "Revised signals, cross-project",
+   "d": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "win": 0,
+   "lose": 0,
+   "sigwin": 0,
+   "siglose": 0,
+   "prepo": NaN
+  },
+  {
+   "a": "GitAssign-R + Graph (LightGCN)",
+   "b": "Revised signals, cross-project",
+   "d": 0.00466748147471696,
+   "lo": -0.0013782418270418576,
+   "hi": 0.010747841758759992,
+   "win": 8,
+   "lose": 6,
+   "sigwin": 2,
+   "siglose": 1,
+   "prepo": 0.2957763671875
+  }
+ ],
+ "f90": [
+  {
+   "a": "BM25 kNN",
+   "b": "Most frequent (90 d)",
+   "d": -0.05253491032917514,
+   "lo": -0.07436012605663801,
+   "hi": -0.030351284488910467,
+   "win": 4,
+   "lose": 10,
+   "sigwin": 0,
+   "siglose": 3,
+   "prepo": 0.0166015625
+  },
+  {
+   "a": "BiLSTM-attention",
+   "b": "Most frequent (90 d)",
+   "d": -0.1391959476532987,
+   "lo": -0.15889350110957773,
+   "hi": -0.11978169049759531,
+   "win": 1,
+   "lose": 13,
+   "sigwin": 0,
+   "siglose": 9,
+   "prepo": 0.000244140625
+  },
+  {
+   "a": "Graph (LightGCN)",
+   "b": "Most frequent (90 d)",
+   "d": -0.16465333851622702,
+   "lo": -0.18788378136013004,
+   "hi": -0.1415419065039884,
+   "win": 0,
+   "lose": 14,
+   "sigwin": 0,
+   "siglose": 11,
+   "prepo": 0.0001220703125
+  },
+  {
+   "a": "Fine-tuned DistilRoBERTa",
+   "b": "Most frequent (90 d)",
+   "d": -0.08985469161314505,
+   "lo": -0.10919829510634477,
+   "hi": -0.07017426873885285,
+   "win": 1,
+   "lose": 13,
+   "sigwin": 0,
+   "siglose": 6,
+   "prepo": 0.0030517578125
+  },
+  {
+   "a": "LambdaMART",
+   "b": "Most frequent (90 d)",
+   "d": 0.05558479775333049,
+   "lo": 0.04090649461024617,
+   "hi": 0.07053368116385694,
+   "win": 13,
+   "lose": 1,
+   "sigwin": 6,
+   "siglose": 1,
+   "prepo": 0.001708984375
+  },
+  {
+   "a": "GitAssign-R + Fine-tuned DistilRoBERTa",
+   "b": "Most frequent (90 d)",
+   "d": 0.04152284208176466,
+   "lo": 0.028358993571770557,
+   "hi": 0.0551581645287327,
+   "win": 12,
+   "lose": 2,
+   "sigwin": 9,
+   "siglose": 1,
+   "prepo": 0.0107421875
+  },
+  {
+   "a": "GitAssign-R + Graph (LightGCN)",
+   "b": "Most frequent (90 d)",
+   "d": 0.04524389859679371,
+   "lo": 0.03117255497274928,
+   "hi": 0.05930894655803003,
+   "win": 12,
+   "lose": 2,
+   "sigwin": 8,
+   "siglose": 1,
+   "prepo": 0.013427734375
+  }
+ ]
+}

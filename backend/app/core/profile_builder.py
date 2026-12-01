@@ -72,6 +72,15 @@ def _normalise_date(s: str) -> str:
     return ""
 
 
+# Newest resolved issues kept per developer (neighbour voting and activity counts).
+MAX_HISTORY = 1000
+
+
+def is_bot(username: str) -> bool:
+    """Automation accounts must never be proposed as assignees."""
+    return (username or "").lower().endswith(("[bot]", "-bot"))
+
+
 def build_profiles(repo: str, cutoff_date: str = None, persist: bool = True):
     """
     Build profiles for all developers in a repo.
@@ -97,6 +106,8 @@ def build_profiles(repo: str, cutoff_date: str = None, persist: bool = True):
     profiles = {}
     for row in resolvers:
         dev = row["username"]
+        if is_bot(dev):
+            continue
         profile = _build_single(conn, repo, dev, cutoff_date)
         if profile:
             profiles[dev] = profile
@@ -142,7 +153,7 @@ def _build_single(conn, repo: str, developer: str, cutoff_date: str = None) -> d
 
     # Get resolved issues (exclude not_planned closures — they are not real history)
     resolved = conn.execute(f"""
-        SELECT i.number, i.title, i.body, i.labels, i.closed_at
+        SELECT DISTINCT i.number, i.title, i.body, i.labels, i.closed_at
         FROM issues i
         JOIN issue_pr_links l ON l.repo=i.repo AND l.issue_num=i.number
         WHERE i.repo=? AND l.resolver=? AND i.state='closed'
@@ -168,7 +179,7 @@ def _build_single(conn, repo: str, developer: str, cutoff_date: str = None) -> d
     resolved_text = " ".join(resolved_texts_list)[:50000]
 
     # Individual issue texts for past_issue_similarity signal
-    resolved_issues_json = json.dumps(resolved_texts_list[:100])
+    resolved_issues_json = json.dumps(resolved_texts_list[:MAX_HISTORY])
 
     # Aggregate component/label counts
     components = {}
@@ -248,7 +259,7 @@ def _build_single(conn, repo: str, developer: str, cutoff_date: str = None) -> d
         "components_json":  json.dumps(components),
         "resolved_text":    resolved_text,
         "resolved_issues_json": resolved_issues_json,
-        "evidence_json": json.dumps(evidence[:100]),
+        "evidence_json": json.dumps(evidence[:MAX_HISTORY]),
         "profile_version": 1,
         "last_active":      last_active or "",
         "open_issue_count": open_count,

@@ -42,6 +42,8 @@ export interface Recommendation {
   s5_recency: number
   s6_workload: number
   s7_domain?: number
+  s8_active_90d?: number
+  s9_history?: number
   domains?: { name: string; weight: number }[]
   domain_summary?: string
   explanation: {
